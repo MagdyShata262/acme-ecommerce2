@@ -14,7 +14,10 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@acme/data-access": ["data-access/src/index.ts"],
+      "@acme/products": ["products/src/index.ts"]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }
